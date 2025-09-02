@@ -31,7 +31,7 @@ const {authenticateUser} = require('../middelewares/authenticateUser')
 router.post(
   "/",
   //multiple images
-  uploadLocal.array("photo" , 2),   
+  uploadCDN.array("photo" , 2),   
   uploadImageKit(true),  
   validate(createPostSchema),   
   authenticateUser,
@@ -42,7 +42,7 @@ router.post(
 router.put(
   "/:id",
   //multiple images
-  uploadLocal.array("photo" , 2),   
+  uploadCDN.array("photo" , 2),   
   uploadImageKit(true),  
   validate(updatePostPutSchema),  
   authenticateUser, 

@@ -10,7 +10,7 @@ const {
 const uploadImageKit = require("../middelewares/uploadImageKit");
 
 
-router.post('/register',  uploadLocal.array("photo" , 2),   
+router.post('/register',  uploadCDN.array("photo" , 2),   
   uploadImageKit(true), register);
 
 router.post('/login', login);
